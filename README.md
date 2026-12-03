@@ -1,5 +1,7 @@
 # CLDT-Net: pre-registered ablation study on DTSim and DTSim-Hard
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24789093.svg)](https://doi.org/10.5281/zenodo.24789093)
+
 Code, pre-registration and complete results for the article
 "A Pre-Registered Ablation Study of Graph-Based Cross-Layer Detection of Cascaded IT/OT Attacks"
 (S. Mitra, N. J. Adiba, S. Aftab, N. T. Khan, A. A. Munia, M. H. Al Kayem; Ahsanullah University of Science and Technology).
@@ -17,17 +19,17 @@ It extends the ICCIT 2026 conference paper on CLDT-Net.
 | `results/preds/` | Validation and test scores per run, used for the paired block-bootstrap tests. |
 | `results/models/` | Checkpoints of the robustness-study models. |
 | `results/q1_manifest.json` | Configuration, seeds, package versions, and the run manifest. |
-| `paper_figures/make_figs.py` | Regenerates Figs. 2-4 of the article from the result tables. |
+| `paper_figures/make_figs.py` | Regenerates Figs. 2, 3 and 5 of the article from the result tables. |
 
 ## Reproduce
 
 1. Upload `notebook/CLDT_Net_Q1.ipynb` to Kaggle, select a T4 GPU, and run all cells (or "Save & Run All").
 2. Outputs are written to `/kaggle/working/q1/`. If a session stops, attach the partial `q1` folder as a dataset and re-run; finished runs are skipped.
-3. `python paper_figures/make_figs.py` writes Figs. 2-4.
+3. `python paper_figures/make_figs.py` writes Figs. 2, 3 and 5.
 
 ## Citation
 
-See `CITATION.cff`. Please also cite the ICCIT 2026 conference paper.
+Archived version: https://doi.org/10.5281/zenodo.24789093. See also `CITATION.cff`. Please also cite the ICCIT 2026 conference paper.
 
 ## License
 
