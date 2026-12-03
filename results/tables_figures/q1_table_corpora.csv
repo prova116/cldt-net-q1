@@ -1,0 +1,4 @@
+Model,F1 mean,F1 std,PR-AUC mean,PR-AUC std,EventRecall mean,EventRecall std,Nuis-FPR mean,Nuis-FPR std,corpora
+CLDT-Net (ours),0.96,0.015,0.988,0.007,1.0,0.0,0.006,0.007,3
+"FlatTCN (fusion, no graph)",0.858,0.026,0.924,0.055,0.927,0.093,0.012,0.018,3
+"FlatTCN+Edge (same inputs, matched params)",0.893,0.016,0.942,0.009,1.0,0.0,0.0,0.0,3

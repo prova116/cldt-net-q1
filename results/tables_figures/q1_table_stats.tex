@@ -1,0 +1,68 @@
+\begin{table}[t]
+\centering
+\small
+\caption{Paired differences A$-$B (mean over seeds). 95\% CI and p from a 600\,s block bootstrap over test time (2000 resamples), Holm-adjusted within bench$\times$metric; seed-level paired t and Wilcoxon p for reference only. \textbf{seeds} = number of seeds common to A and B (paired tests use only these). Smallest attainable two-sided Wilcoxon p: 0.0625 with 5 common seeds, 0.125 with 4, 0.25 with 3, so the block-bootstrap CI is the primary evidence.}
+\label{tab:q1stats}
+\begin{tabular}{llllrrrrrrrr}
+\toprule
+bench & metric & A & B & seeds & delta & ci_lo & ci_hi & p_boot & p_t_seeds & p_wilcoxon_seeds & p_holm \\
+\midrule
+std & PR-AUC & CLDT-Net (ours) & FlatTCN+Edge (same inputs, matched params) & 5 & 0.035 & 0.018 & 0.056 & 0.001 & 0.009 & 0.062 & 0.008 \\
+std & F1 & CLDT-Net (ours) & FlatTCN+Edge (same inputs, matched params) & 5 & 0.060 & 0.034 & 0.097 & 0.001 & 0.006 & 0.062 & 0.008 \\
+std & PR-AUC & CLDT-Net (ours) & FlatTCN (fusion, no graph) & 5 & 0.032 & 0.014 & 0.055 & 0.001 & 0.031 & 0.062 & 0.008 \\
+std & F1 & CLDT-Net (ours) & FlatTCN (fusion, no graph) & 5 & 0.096 & 0.067 & 0.133 & 0.001 & 0.001 & 0.062 & 0.008 \\
+std & PR-AUC & CLDT-Net (ours) & CLDT-Net on random type-preserving graph & 5 & 0.016 & 0.001 & 0.046 & 0.008 & 0.000 & 0.062 & 0.056 \\
+std & F1 & CLDT-Net (ours) & CLDT-Net on random type-preserving graph & 5 & 0.018 & -0.004 & 0.058 & 0.275 & 0.005 & 0.062 & 1.000 \\
+std & PR-AUC & CLDT-Net (ours) & CLDT-Net (IT-only) & 5 & 0.003 & 0.000 & 0.007 & 0.025 & 0.071 & 0.125 & 0.150 \\
+std & F1 & CLDT-Net (ours) & CLDT-Net (IT-only) & 5 & 0.013 & 0.003 & 0.024 & 0.006 & 0.142 & 0.125 & 0.042 \\
+std & PR-AUC & CLDT-Net (ours) & CLDT-Net (OT-only) & 5 & 0.090 & 0.043 & 0.153 & 0.001 & 0.000 & 0.062 & 0.008 \\
+std & F1 & CLDT-Net (ours) & CLDT-Net (OT-only) & 5 & 0.112 & 0.052 & 0.188 & 0.001 & 0.000 & 0.062 & 0.008 \\
+std & PR-AUC & CLDT-Net (ours) & GDN (Deng & Hooi, 2021) & 5 & 0.324 & 0.225 & 0.440 & 0.001 & 0.000 & 0.062 & 0.008 \\
+std & F1 & CLDT-Net (ours) & GDN (Deng & Hooi, 2021) & 5 & 0.383 & 0.270 & 0.529 & 0.001 & 0.000 & 0.062 & 0.008 \\
+std & PR-AUC & CLDT-Net (ours) & USAD (Audibert et al., 2020) & 5 & 0.406 & 0.276 & 0.513 & 0.001 & 0.000 & 0.062 & 0.008 \\
+std & F1 & CLDT-Net (ours) & USAD (Audibert et al., 2020) & 5 & 0.933 & 0.909 & 0.956 & 0.001 & 0.000 & 0.062 & 0.008 \\
+std & PR-AUC & CLDT-Net (ours) & LSTM-AE & 5 & 0.218 & 0.138 & 0.317 & 0.001 & 0.000 & 0.062 & 0.008 \\
+std & F1 & CLDT-Net (ours) & LSTM-AE & 5 & 0.711 & 0.548 & 0.874 & 0.001 & 0.000 & 0.062 & 0.008 \\
+std & PR-AUC & CLDT-Net (ours) & - ontology relations (homogeneous graph) & 5 & -0.001 & -0.002 & 0.000 & 0.199 & 0.356 & 0.438 & 0.796 \\
+std & F1 & CLDT-Net (ours) & - ontology relations (homogeneous graph) & 5 & -0.005 & -0.009 & -0.001 & 0.017 & 0.101 & 0.125 & 0.102 \\
+std & PR-AUC & CLDT-Net (ours) & - learned temporal contracts & 5 & 0.001 & -0.003 & 0.005 & 0.719 & 0.621 & 0.625 & 1.000 \\
+std & F1 & CLDT-Net (ours) & - learned temporal contracts & 5 & 0.000 & -0.005 & 0.005 & 0.937 & 0.967 & 1.000 & 1.000 \\
+std & PR-AUC & CLDT-Net (ours) & - physics-informed twin & 5 & -0.001 & -0.003 & 0.000 & 0.113 & 0.404 & 0.625 & 0.565 \\
+std & F1 & CLDT-Net (ours) & - physics-informed twin & 5 & 0.001 & -0.003 & 0.005 & 0.612 & 0.686 & 0.625 & 1.000 \\
+std & PR-AUC & CLDT-Net (ours) & - contrastive alignment & 5 & -0.000 & -0.001 & 0.001 & 0.669 & 0.578 & 0.812 & 1.000 \\
+std & F1 & CLDT-Net (ours) & - contrastive alignment & 5 & -0.002 & -0.008 & 0.005 & 0.600 & 0.725 & 0.625 & 1.000 \\
+std & PR-AUC & CLDT-Net (ours) & - declared contract descriptors & 5 & -0.000 & -0.001 & 0.001 & 0.483 & 0.713 & 0.812 & 1.000 \\
+std & F1 & CLDT-Net (ours) & - declared contract descriptors & 5 & -0.007 & -0.010 & -0.003 & 0.004 & 0.046 & 0.062 & 0.032 \\
+std & PR-AUC & CLDT-Net (ours) & - all timing inputs (edge + node) & 5 & 0.162 & 0.082 & 0.264 & 0.001 & 0.003 & 0.062 & 0.008 \\
+std & F1 & CLDT-Net (ours) & - all timing inputs (edge + node) & 5 & 0.171 & 0.088 & 0.279 & 0.001 & 0.008 & 0.062 & 0.008 \\
+std & PR-AUC & CLDT-Net (ours) & timing only through contract head & 5 & 0.029 & 0.005 & 0.070 & 0.002 & 0.000 & 0.062 & 0.016 \\
+std & F1 & CLDT-Net (ours) & timing only through contract head & 5 & 0.044 & 0.004 & 0.093 & 0.021 & 0.017 & 0.062 & 0.105 \\
+hard & PR-AUC & CLDT-Net (ours) & FlatTCN+Edge (same inputs, matched params) & 5 & 0.325 & 0.201 & 0.480 & 0.001 & 0.000 & 0.062 & 0.006 \\
+hard & F1 & CLDT-Net (ours) & FlatTCN+Edge (same inputs, matched params) & 5 & 0.288 & 0.165 & 0.434 & 0.001 & 0.001 & 0.062 & 0.006 \\
+hard & PR-AUC & CLDT-Net (ours) & FlatTCN (fusion, no graph) & 5 & 0.384 & 0.247 & 0.547 & 0.001 & 0.000 & 0.062 & 0.006 \\
+hard & F1 & CLDT-Net (ours) & FlatTCN (fusion, no graph) & 5 & 0.344 & 0.182 & 0.530 & 0.001 & 0.000 & 0.062 & 0.006 \\
+hard & PR-AUC & CLDT-Net (ours) & CLDT-Net on random type-preserving graph & 5 & 0.069 & 0.025 & 0.136 & 0.001 & 0.000 & 0.062 & 0.006 \\
+hard & F1 & CLDT-Net (ours) & CLDT-Net on random type-preserving graph & 5 & 0.022 & -0.044 & 0.093 & 0.526 & 0.301 & 0.312 & 1.000 \\
+hard & PR-AUC & CLDT-Net (ours) & - learned temporal contracts & 5 & 0.025 & 0.006 & 0.059 & 0.001 & 0.013 & 0.062 & 0.006 \\
+hard & F1 & CLDT-Net (ours) & - learned temporal contracts & 5 & 0.011 & -0.047 & 0.054 & 0.645 & 0.823 & 0.812 & 1.000 \\
+hard & PR-AUC & CLDT-Net (ours) & - physics-informed twin & 5 & 0.004 & 0.001 & 0.011 & 0.013 & 0.179 & 0.312 & 0.039 \\
+hard & F1 & CLDT-Net (ours) & - physics-informed twin & 5 & -0.011 & -0.029 & 0.002 & 0.101 & 0.414 & 0.625 & 0.404 \\
+hard & PR-AUC & CLDT-Net (ours) & - ontology relations (homogeneous graph) & 5 & 0.003 & 0.001 & 0.006 & 0.001 & 0.123 & 0.188 & 0.006 \\
+hard & F1 & CLDT-Net (ours) & - ontology relations (homogeneous graph) & 5 & -0.036 & -0.061 & -0.019 & 0.001 & 0.153 & 0.188 & 0.006 \\
+hard & PR-AUC & CLDT-Net (ours) & - declared contract descriptors & 5 & -0.001 & -0.003 & 0.002 & 0.670 & 0.557 & 0.812 & 0.670 \\
+hard & F1 & CLDT-Net (ours) & - declared contract descriptors & 5 & 0.036 & 0.019 & 0.055 & 0.001 & 0.207 & 0.188 & 0.006 \\
+hard & PR-AUC & CLDT-Net (ours) & - all timing inputs (edge + node) & 5 & 0.411 & 0.300 & 0.535 & 0.001 & 0.015 & 0.062 & 0.006 \\
+hard & F1 & CLDT-Net (ours) & - all timing inputs (edge + node) & 5 & 0.380 & 0.272 & 0.489 & 0.001 & 0.016 & 0.062 & 0.006 \\
+hard & PR-AUC & CLDT-Net (ours) & timing only through contract head & 5 & 0.036 & 0.001 & 0.078 & 0.044 & 0.001 & 0.062 & 0.088 \\
+hard & F1 & CLDT-Net (ours) & timing only through contract head & 5 & -0.007 & -0.068 & 0.042 & 0.835 & 0.540 & 0.625 & 1.000 \\
+hard & PR-AUC & CLDT-Net (ours) & GDN (Deng & Hooi, 2021) & 5 & 0.489 & 0.377 & 0.618 & 0.001 & 0.000 & 0.062 & 0.006 \\
+hard & F1 & CLDT-Net (ours) & GDN (Deng & Hooi, 2021) & 5 & 0.466 & 0.344 & 0.589 & 0.001 & 0.000 & 0.062 & 0.006 \\
+hard & PR-AUC & CLDT-Net (ours) & USAD (Audibert et al., 2020) & 5 & 0.585 & 0.436 & 0.751 & 0.001 & 0.000 & 0.062 & 0.006 \\
+hard & F1 & CLDT-Net (ours) & USAD (Audibert et al., 2020) & 5 & 0.563 & 0.502 & 0.625 & 0.001 & 0.000 & 0.062 & 0.006 \\
+std & PR-AUC & timing only through contract head & - all timing inputs (edge + node) & 5 & 0.134 & 0.056 & 0.240 & 0.001 & 0.008 & 0.062 & 0.008 \\
+std & F1 & timing only through contract head & - all timing inputs (edge + node) & 5 & 0.127 & 0.041 & 0.241 & 0.003 & 0.039 & 0.062 & 0.027 \\
+hard & PR-AUC & timing only through contract head & - all timing inputs (edge + node) & 5 & 0.375 & 0.258 & 0.510 & 0.001 & 0.020 & 0.062 & 0.006 \\
+hard & F1 & timing only through contract head & - all timing inputs (edge + node) & 5 & 0.388 & 0.291 & 0.498 & 0.001 & 0.018 & 0.062 & 0.006 \\
+\bottomrule
+\end{tabular}
+\end{table}

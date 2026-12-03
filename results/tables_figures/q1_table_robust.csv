@@ -1,0 +1,73 @@
+model,axis,value,policy,F1,Recall,CleanFPR,PR-AUC
+CLDT-Net (ours),IT dropout,0.3,ACI (delayed feedback),0.435,0.325,0.022,0.862
+CLDT-Net (ours),IT dropout,0.3,fixed,0.442,0.965,0.672,0.862
+CLDT-Net (ours),IT dropout,0.3,recalibrated,0.79,0.707,0.014,0.862
+CLDT-Net (ours),IT dropout,0.6,ACI (delayed feedback),0.26,0.173,0.022,0.765
+CLDT-Net (ours),IT dropout,0.6,fixed,0.396,0.945,0.774,0.765
+CLDT-Net (ours),IT dropout,0.6,recalibrated,0.689,0.575,0.015,0.765
+CLDT-Net (ours),clean,0.0,ACI (delayed feedback),0.944,0.957,0.019,0.99
+CLDT-Net (ours),clean,0.0,fixed,0.966,0.986,0.015,0.99
+CLDT-Net (ours),clean,0.0,recalibrated,0.966,0.986,0.015,0.99
+CLDT-Net (ours),latency x,2.5,ACI (delayed feedback),0.084,0.048,0.022,0.982
+CLDT-Net (ours),latency x,2.5,fixed,0.342,1.0,1.0,0.982
+CLDT-Net (ours),latency x,2.5,recalibrated,0.961,0.975,0.015,0.982
+CLDT-Net (ours),latency x,6.0,ACI (delayed feedback),0.083,0.047,0.022,0.977
+CLDT-Net (ours),latency x,6.0,fixed,0.342,1.0,1.0,0.977
+CLDT-Net (ours),latency x,6.0,recalibrated,0.956,0.965,0.015,0.977
+CLDT-Net (ours),sensor noise,0.1,ACI (delayed feedback),0.932,0.936,0.02,0.99
+CLDT-Net (ours),sensor noise,0.1,fixed,0.935,0.988,0.034,0.99
+CLDT-Net (ours),sensor noise,0.1,recalibrated,0.964,0.986,0.016,0.99
+CLDT-Net (ours),sensor noise,0.25,ACI (delayed feedback),0.705,0.644,0.021,0.985
+CLDT-Net (ours),sensor noise,0.25,fixed,0.717,0.993,0.336,0.985
+CLDT-Net (ours),sensor noise,0.25,recalibrated,0.951,0.976,0.021,0.985
+CLDT-Net (ours),sensor noise,0.5,ACI (delayed feedback),0.326,0.254,0.022,0.939
+CLDT-Net (ours),sensor noise,0.5,fixed,0.407,0.999,0.775,0.939
+CLDT-Net (ours),sensor noise,0.5,recalibrated,0.868,0.849,0.023,0.939
+CLDT-Net + perturbation-augmented training,IT dropout,0.3,ACI (delayed feedback),0.821,0.752,0.022,0.958
+CLDT-Net + perturbation-augmented training,IT dropout,0.3,fixed,0.791,0.943,0.119,0.958
+CLDT-Net + perturbation-augmented training,IT dropout,0.3,recalibrated,0.927,0.926,0.02,0.958
+CLDT-Net + perturbation-augmented training,IT dropout,0.6,ACI (delayed feedback),0.768,0.675,0.021,0.92
+CLDT-Net + perturbation-augmented training,IT dropout,0.6,fixed,0.621,0.912,0.281,0.92
+CLDT-Net + perturbation-augmented training,IT dropout,0.6,recalibrated,0.89,0.854,0.017,0.92
+CLDT-Net + perturbation-augmented training,clean,0.0,ACI (delayed feedback),0.946,0.966,0.021,0.991
+CLDT-Net + perturbation-augmented training,clean,0.0,fixed,0.966,0.991,0.016,0.991
+CLDT-Net + perturbation-augmented training,clean,0.0,recalibrated,0.966,0.991,0.016,0.991
+CLDT-Net + perturbation-augmented training,latency x,2.5,ACI (delayed feedback),0.937,0.949,0.021,0.992
+CLDT-Net + perturbation-augmented training,latency x,2.5,fixed,0.96,0.991,0.02,0.992
+CLDT-Net + perturbation-augmented training,latency x,2.5,recalibrated,0.965,0.991,0.017,0.992
+CLDT-Net + perturbation-augmented training,latency x,6.0,ACI (delayed feedback),0.932,0.943,0.021,0.991
+CLDT-Net + perturbation-augmented training,latency x,6.0,fixed,0.874,0.993,0.078,0.991
+CLDT-Net + perturbation-augmented training,latency x,6.0,recalibrated,0.966,0.991,0.017,0.991
+CLDT-Net + perturbation-augmented training,sensor noise,0.1,ACI (delayed feedback),0.955,0.985,0.021,0.991
+CLDT-Net + perturbation-augmented training,sensor noise,0.1,fixed,0.964,0.991,0.018,0.991
+CLDT-Net + perturbation-augmented training,sensor noise,0.1,recalibrated,0.97,0.991,0.014,0.991
+CLDT-Net + perturbation-augmented training,sensor noise,0.25,ACI (delayed feedback),0.938,0.949,0.021,0.991
+CLDT-Net + perturbation-augmented training,sensor noise,0.25,fixed,0.939,0.991,0.033,0.991
+CLDT-Net + perturbation-augmented training,sensor noise,0.25,recalibrated,0.966,0.99,0.016,0.991
+CLDT-Net + perturbation-augmented training,sensor noise,0.5,ACI (delayed feedback),0.865,0.823,0.021,0.986
+CLDT-Net + perturbation-augmented training,sensor noise,0.5,fixed,0.767,0.99,0.166,0.986
+CLDT-Net + perturbation-augmented training,sensor noise,0.5,recalibrated,0.949,0.971,0.021,0.986
+"FlatTCN+Edge (same inputs, matched params)",IT dropout,0.3,ACI (delayed feedback),0.837,0.776,0.021,0.925
+"FlatTCN+Edge (same inputs, matched params)",IT dropout,0.3,fixed,0.873,0.844,0.025,0.925
+"FlatTCN+Edge (same inputs, matched params)",IT dropout,0.3,recalibrated,0.874,0.831,0.02,0.925
+"FlatTCN+Edge (same inputs, matched params)",IT dropout,0.6,ACI (delayed feedback),0.809,0.732,0.021,0.901
+"FlatTCN+Edge (same inputs, matched params)",IT dropout,0.6,fixed,0.842,0.809,0.032,0.901
+"FlatTCN+Edge (same inputs, matched params)",IT dropout,0.6,recalibrated,0.839,0.773,0.02,0.901
+"FlatTCN+Edge (same inputs, matched params)",clean,0.0,ACI (delayed feedback),0.875,0.838,0.02,0.96
+"FlatTCN+Edge (same inputs, matched params)",clean,0.0,fixed,0.922,0.909,0.017,0.96
+"FlatTCN+Edge (same inputs, matched params)",clean,0.0,recalibrated,0.922,0.909,0.017,0.96
+"FlatTCN+Edge (same inputs, matched params)",latency x,2.5,ACI (delayed feedback),0.861,0.817,0.021,0.957
+"FlatTCN+Edge (same inputs, matched params)",latency x,2.5,fixed,0.905,0.923,0.033,0.957
+"FlatTCN+Edge (same inputs, matched params)",latency x,2.5,recalibrated,0.908,0.864,0.011,0.957
+"FlatTCN+Edge (same inputs, matched params)",latency x,6.0,ACI (delayed feedback),0.303,0.197,0.022,0.947
+"FlatTCN+Edge (same inputs, matched params)",latency x,6.0,fixed,0.456,0.99,0.633,0.947
+"FlatTCN+Edge (same inputs, matched params)",latency x,6.0,recalibrated,0.897,0.844,0.011,0.947
+"FlatTCN+Edge (same inputs, matched params)",sensor noise,0.1,ACI (delayed feedback),0.874,0.836,0.02,0.96
+"FlatTCN+Edge (same inputs, matched params)",sensor noise,0.1,fixed,0.921,0.91,0.019,0.96
+"FlatTCN+Edge (same inputs, matched params)",sensor noise,0.1,recalibrated,0.919,0.905,0.018,0.96
+"FlatTCN+Edge (same inputs, matched params)",sensor noise,0.25,ACI (delayed feedback),0.864,0.821,0.021,0.957
+"FlatTCN+Edge (same inputs, matched params)",sensor noise,0.25,fixed,0.913,0.909,0.023,0.957
+"FlatTCN+Edge (same inputs, matched params)",sensor noise,0.25,recalibrated,0.913,0.894,0.018,0.957
+"FlatTCN+Edge (same inputs, matched params)",sensor noise,0.5,ACI (delayed feedback),0.824,0.756,0.021,0.944
+"FlatTCN+Edge (same inputs, matched params)",sensor noise,0.5,fixed,0.878,0.908,0.045,0.944
+"FlatTCN+Edge (same inputs, matched params)",sensor noise,0.5,recalibrated,0.895,0.862,0.018,0.944

@@ -1,0 +1,15 @@
+\begin{table}[t]
+\centering
+\small
+\caption{Variation across independently simulated DTSim corpora (seed fixed).}
+\label{tab:q1corpora}
+\begin{tabular}{lrrrrrrrrr}
+\toprule
+Model & F1 mean & F1 std & PR-AUC mean & PR-AUC std & EventRecall mean & EventRecall std & Nuis-FPR mean & Nuis-FPR std & corpora \\
+\midrule
+CLDT-Net (ours) & 0.960 & 0.015 & 0.988 & 0.007 & 1.000 & 0.000 & 0.006 & 0.007 & 3 \\
+FlatTCN (fusion, no graph) & 0.858 & 0.026 & 0.924 & 0.055 & 0.927 & 0.093 & 0.012 & 0.018 & 3 \\
+FlatTCN+Edge (same inputs, matched params) & 0.893 & 0.016 & 0.942 & 0.009 & 1.000 & 0.000 & 0.000 & 0.000 & 3 \\
+\bottomrule
+\end{tabular}
+\end{table}
