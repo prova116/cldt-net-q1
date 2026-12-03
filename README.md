@@ -1,6 +1,6 @@
 # CLDT-Net: pre-registered ablation study on DTSim and DTSim-Hard
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24789093.svg)](https://doi.org/10.5281/zenodo.24789093)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24789092.svg)](https://doi.org/10.5281/zenodo.24789092)
 
 Code, pre-registration and complete results for the article
 "A Pre-Registered Ablation Study of Graph-Based Cross-Layer Detection of Cascaded IT/OT Attacks"
@@ -28,7 +28,7 @@ Code, pre-registration and complete results for the article
 
 ## Citation
 
-Archived version: https://doi.org/10.5281/zenodo.24789093. See also `CITATION.cff`.
+Archived version: https://doi.org/10.5281/zenodo.24789092. See also `CITATION.cff`.
 
 ## License
 
