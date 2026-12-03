@@ -5,7 +5,6 @@
 Code, pre-registration and complete results for the article
 "A Pre-Registered Ablation Study of Graph-Based Cross-Layer Detection of Cascaded IT/OT Attacks"
 (S. Mitra, N. J. Adiba, S. Aftab, N. T. Khan, A. A. Munia, M. H. Al Kayem; Ahsanullah University of Science and Technology).
-It extends the ICCIT 2026 conference paper on CLDT-Net.
 
 ## Contents
 
@@ -29,7 +28,7 @@ It extends the ICCIT 2026 conference paper on CLDT-Net.
 
 ## Citation
 
-Archived version: https://doi.org/10.5281/zenodo.24789093. See also `CITATION.cff`. Please also cite the ICCIT 2026 conference paper.
+Archived version: https://doi.org/10.5281/zenodo.24789093. See also `CITATION.cff`.
 
 ## License
 
