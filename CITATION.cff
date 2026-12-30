@@ -2,16 +2,12 @@ cff-version: 1.2.0
 message: "If you use this code or data, please cite the article below."
 title: "CLDT-Net pre-registered ablation study: code and results"
 authors:
-  - family-names: Mitra
-    given-names: Srabani
-  - family-names: Adiba
-    given-names: Nusrat Jahan
   - family-names: Aftab
     given-names: Sumaiya
   - family-names: Khan
     given-names: Nabiha Tahsin
-  - family-names: Munia
-    given-names: Afsana Ahmed
-  - family-names: Al Kayem
-    given-names: Md Hasan
+  - family-names: Mitra
+    given-names: Srabani
+  - family-names: Adiba
+    given-names: Nusrat Jahan
 license: MIT

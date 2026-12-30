@@ -4,7 +4,7 @@
 
 Code, pre-registration and complete results for the article
 "A Pre-Registered Ablation Study of Graph-Based Cross-Layer Detection of Cascaded IT/OT Attacks"
-(S. Mitra, N. J. Adiba, S. Aftab, N. T. Khan, A. A. Munia, M. H. Al Kayem; Ahsanullah University of Science and Technology).
+(S. Aftab, N. T. Khan, S. Mitra, N. J. Adiba; Ahsanullah University of Science and Technology).
 
 ## Contents
 
